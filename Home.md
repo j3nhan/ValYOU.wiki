@@ -1,8 +1,8 @@
 Welcome to the FullStackProject wiki!
 
-# FullStack Proposal
+# FullStack Design Documents
 
-[Fullstack Heroku]() *Place holder for link
+[Fullstack Heroku]() *Place holder link*
 
 + [MVP List](mvp-list)
 + [Schema](schema)
