@@ -40,7 +40,9 @@
 | updated_at    | datetime  | not null                        |
 
 * `category_id` references `categories` 
-* index on `[:item_name, :seller_name, :category_id], unique: true`
+* index on `category_id, unique: true`
+* index on `item_name, unique: true` 
+* index on `seller_name, unique: true`
 
 ---
 ### `cart_items`
