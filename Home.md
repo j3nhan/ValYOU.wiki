@@ -8,5 +8,5 @@ Welcome to the FullStackProject wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy]
++ [Frontend Routes and Components](frontend-routes-and-components)
 + [Wireframes](wireframes)
