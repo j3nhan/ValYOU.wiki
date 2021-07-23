@@ -1,9 +1,9 @@
-`users`
+### `users`
 
 | **Column Name**     | **Data Type** | **Details **      |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| email           | string    | not null, indexed, unique |
+| email           | string``````    | not null, indexed, unique |
 | first_name      | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
@@ -13,8 +13,9 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
---
-`categories`
+---
+### `categories`
+
 | **Column Name** | **Data Type** | **Details**         |
 |---------------|-----------|---------------------------|
 | id            | integer   | not null, primary key     |
@@ -24,8 +25,8 @@
  
 * index on `category_name, unique: true`
 
---
-`items`
+---
+### `items`
 
 | **Column Name**     | **Data Type** | **Details **          |
 |---------------|-----------|---------------------------------|
@@ -41,8 +42,8 @@
 * `category_id` references `categories` 
 * index on `[:item_name, :seller_name, :category_id], unique: true`
 
---
-`cart_items`
+---
+### `cart_items`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -57,8 +58,8 @@
 * `item_id` references `items`
 * index on `[:user_id, :item_id], unique: true`
 
---
-`reviews`
+----
+### `reviews`
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
