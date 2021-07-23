@@ -9,4 +9,3 @@ Welcome to the FullStackProject wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
-+ [Wireframes](wireframes)
