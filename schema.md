@@ -1,6 +1,6 @@
 ### `users`
 
-| **Column Name**     | **Data Type** | **Details **      |
+| **Column Name**     | **Data Type** |      Details      |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
@@ -28,7 +28,7 @@
 ---
 ### `items`
 
-| **Column Name**     | **Data Type** | **Details **          |
+| **Column Name**     | **Data Type** | Details               |
 |---------------|-----------|---------------------------------|
 | id            | integer   | not null, primary key           |
 | item_name     | string    | not null, indexed, unique       |
