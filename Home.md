@@ -6,6 +6,6 @@ Welcome to the FullStackProject wiki!
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
++ [Backend Routes](backend-routes)
 + [Frontend Routes and Components](frontend-routes-and-components)
