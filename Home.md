@@ -5,7 +5,7 @@ Welcome to the FullStackProject wiki!
 [Fullstack Heroku]() *Place holder link*
 
 + [MVP List](mvp-list)
-+ [Schema](schema)
++ [Database Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
