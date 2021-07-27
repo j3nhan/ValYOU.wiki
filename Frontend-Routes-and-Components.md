@@ -16,19 +16,20 @@
 
 * `/users/:userId`
    * `ProfileComponent`
-   * `CartIndex` 
+   * `CartComponent` 
       * `ItemIndex`
-      * `ItemIndexItem`
+         * `ItemIndexItem`
 
 * `/items/:itemId`
-   * `ItemDetails`
-   * `ItemIndex`
-      * `ItemIndexItem`
+   * `ItemComponent`
+   * `CategoryIndex`
+      * `ItemIndex`
+         * `ItemIndexItem`
    * `ReviewIndex`
       * `ReviewIndexItem`
 
-* `/reviews/:id`
-   * `ReviewDetails`
+* `/reviews/:reviewId`
+   * `ReviewComponent`
    * `ReviewIndex`
       * `ReviewIndexItem`
   
