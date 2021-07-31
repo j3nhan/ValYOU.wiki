@@ -1,8 +1,8 @@
-Welcome to the FullStackProject wiki!
+Welcome to the ValYou wiki!
 
-# FullStack Design Documents
+# ValYOU Design Documents
 
-[Fullstack Heroku]() *Place holder link*
+[ValYou Heroku]() *Place holder link*
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
