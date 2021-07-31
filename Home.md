@@ -1,8 +1,8 @@
-Welcome to the ValYou wiki!
-_Full Stack Amazon Clone_
+Welcome to ValYou wiki!
 
----
 # ValYOU Design Documents
+
+**_Full Stack Amazon Clone_**
 
 [ValYou Heroku]() *Place holder link*
 
