@@ -1,5 +1,3 @@
-```js
-
 {
     entities: {
         users: {
@@ -115,17 +113,19 @@
                 author_id: 3,
                 item_id: 23
             }
-        }, 
-
-        ui: {
-            loading: true / false
-        },
-
-        errors: {
-            login: ["Email and password combination cannot be found. Please try again."],
-            password: ["Password must include a minimum of 6 characters."],
-            review: ["Review must include rating."],
-            checkout: ["Login is required for check out."]
         }
-    }
+    },
+
+    ui: {
+        loading: true / false
+    },
+
+    errors: {
+        login: ["Email and password combination cannot be found."],
+        password: ["Password must include a minimum of 6 characters."],
+        review: ["Review must include rating."],
+        checkout: ["Login is required for check out."]
+    },
+
+    session: { currentUserId: 1}
 }
