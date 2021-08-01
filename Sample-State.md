@@ -122,7 +122,7 @@
 
     errors: {
         login: ["Email and password combination cannot be found."],
-        email: ["Email has already been taken."]
+        email: ["Email has already been taken."],
         password: ["Password must include a minimum of 6 characters."],
         review: ["Review must include rating."],
         checkout: ["Login is required for check out."]
