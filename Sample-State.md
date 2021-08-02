@@ -121,8 +121,8 @@
     },
 
     errors: {
-        login: ["Email and password combination cannot be found."],
-        email: ["Email has already been taken."],
+        login: ["Email/password combination cannot be found."],
+        email: ["Email already exists."],
         password: ["Password must include a minimum of 6 characters."],
         review: ["Review must include rating."],
         checkout: ["Login is required for check out."]
