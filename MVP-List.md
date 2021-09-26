@@ -1,4 +1,4 @@
-Amazon-Clone is a website that allows users to support small businesses and underrepresented groups by purchasing.
+ValYOU is a full stack web application clone of Amazon that focuses on supporting small businesses and underrepresented groups. This site is built with Ruby on Rails on the back-end and React Redux on the front-end. It uses PostgreSQL database along with Amazon AWS S3 to store user and product data.  
 
 1. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, log in and log out.
